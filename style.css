@@ -1,0 +1,132 @@
+
+*{
+    padding: 0;
+    margin: 0%;
+    box-sizing: border-box;
+   color: #ffffff;
+   font-family: georgia;
+}
+body{ background-image: url(images/flower2.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size:cover;
+  background-attachment:fixed ;
+}
+
+nav{
+     background-color: rgba(220, 3, 93, 0.279) ;
+   font-size: larger;
+    display: flex;
+    justify-content: space-evenly;
+    padding: 20px 0;
+
+}
+
+a{
+    text-decoration: none;
+  
+}
+
+
+main{
+  
+margin-top: 10px;
+   
+
+   justify-content: center; 
+   align-items: center;
+   height: 600px;
+margin-left: 100px;
+   display: flex;
+   flex-direction: column;
+
+ padding-left: 90px;
+ 
+}
+
+h1.name{
+    font-weight:bolder;
+    font-size: 20px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+   
+    margin-right: 150px;
+}
+
+h2{  
+     font-family: dancing script;
+    font-size: 150px;
+    margin-bottom: 0px;
+margin-right: 100px;
+}
+p.home{  
+    height: 20%;
+   font-weight: 400;
+   font-size: 60px;
+   margin-right: 15%;
+   font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}   
+
+a:hover{
+
+text-shadow:0px 0px 8px #ffffff;
+}
+a:active{
+    border-bottom:2px solid #000000;
+    padding-bottom: 17px;
+   
+
+}
+i#icon{
+  display: none;
+}
+
+
+button{
+    background-color:rgb(207, 73, 118);
+    padding: 20px 50px;
+    margin-top: 130px;
+    margin-right: 15%;
+    border:2px solid transparent;
+    border-radius: 30px;
+    font-size: larger;
+    font-weight: 600;
+}
+button:hover{
+ 
+    border: 2px solid white;
+    background-image: url(images/flower2.jpg);
+    background-position: center;
+    background-size: cover;
+}
+a.shop:active{
+border: none;
+}
+
+
+@media(max-width:1345px)
+    {
+       body{
+        text-align: center;  
+        }
+    }
+    @media(max-width:1000px)
+    {
+         h2{
+        text-align: center;  
+        }
+    }
+    @media(max-width:650px)
+    {
+ 
+       
+       i#icon{
+      display: contents;
+      font-size: x-large;
+   
+        }
+    }
+    @media(max-width:360px){
+
+        
+    }
